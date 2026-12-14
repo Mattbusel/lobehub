@@ -689,6 +689,7 @@
   "builtins.lobe-task.apiName.runTasks": "Aufgaben ausführen",
   "builtins.lobe-task.apiName.setTaskSchedule": "Zeitplan festlegen",
   "builtins.lobe-task.apiName.setTaskVerify": "Überprüfung festlegen",
+  "builtins.lobe-task.apiName.skipTaskRun": "Diesen Lauf überspringen",
   "builtins.lobe-task.apiName.updateTaskComment": "Kommentar aktualisieren",
   "builtins.lobe-task.apiName.updateTaskStatus": "Status aktualisieren",
   "builtins.lobe-task.apiName.viewTask": "Aufgabe anzeigen",

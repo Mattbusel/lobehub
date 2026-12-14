@@ -689,6 +689,7 @@
   "builtins.lobe-task.apiName.runTasks": "اجرای وظایف",
   "builtins.lobe-task.apiName.setTaskSchedule": "تنظیم زمان‌بندی",
   "builtins.lobe-task.apiName.setTaskVerify": "تنظیم تأیید",
+  "builtins.lobe-task.apiName.skipTaskRun": "رد کردن این اجرا",
   "builtins.lobe-task.apiName.updateTaskComment": "به‌روزرسانی نظر",
   "builtins.lobe-task.apiName.updateTaskStatus": "به‌روزرسانی وضعیت",
   "builtins.lobe-task.apiName.viewTask": "مشاهده وظیفه",

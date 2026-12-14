@@ -689,6 +689,7 @@
   "builtins.lobe-task.apiName.runTasks": "Chạy các nhiệm vụ",
   "builtins.lobe-task.apiName.setTaskSchedule": "Đặt lịch trình",
   "builtins.lobe-task.apiName.setTaskVerify": "Đặt xác minh",
+  "builtins.lobe-task.apiName.skipTaskRun": "Bỏ qua lần chạy này",
   "builtins.lobe-task.apiName.updateTaskComment": "Cập nhật bình luận",
   "builtins.lobe-task.apiName.updateTaskStatus": "Cập nhật trạng thái",
   "builtins.lobe-task.apiName.viewTask": "Xem nhiệm vụ",
